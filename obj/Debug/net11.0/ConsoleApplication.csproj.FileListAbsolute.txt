@@ -1,0 +1,16 @@
+C:\Users\student\Downloads\ConsoleApplication\bin\Debug\net11.0\ConsoleApplication.exe
+C:\Users\student\Downloads\ConsoleApplication\bin\Debug\net11.0\ConsoleApplication.deps.json
+C:\Users\student\Downloads\ConsoleApplication\bin\Debug\net11.0\ConsoleApplication.runtimeconfig.json
+C:\Users\student\Downloads\ConsoleApplication\bin\Debug\net11.0\ConsoleApplication.runtimeconfig.dev.json
+C:\Users\student\Downloads\ConsoleApplication\bin\Debug\net11.0\ConsoleApplication.dll
+C:\Users\student\Downloads\ConsoleApplication\bin\Debug\net11.0\ConsoleApplication.pdb
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleApplication.AssemblyInfoInputs.cache
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleApplication.AssemblyInfo.cs
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleApplication.csproj.CoreCompileInputs.cache
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleApplication.dll
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\refint\ConsoleApplication.dll
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleApplication.pdb
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleApplication.genruntimeconfig.cache
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ref\ConsoleApplication.dll
+C:\Users\student\Downloads\ConsoleApplication\obj\Debug\net11.0\ConsoleA.44DD3A81.Up2Date
